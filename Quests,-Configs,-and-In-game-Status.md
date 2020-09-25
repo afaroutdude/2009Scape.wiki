@@ -110,8 +110,8 @@ Have a config not listed here? Feel free to update this page or let us know on t
 |56|Death Plateau||||||43
 |55|Nature Spirit|307|0|1|110|Unstarted|94
 |54|Priest In Peril|302|0|1|100|In-game|98
-|53|Elemental Workshop I||||||51
-|52|Big Chompy Bird Hunting||||||34
+|53|Elemental Workshop I|299|0|1|-1||51
+|52|Big Chompy Bird Hunting|293|0|1|?||34
 |51|Rune Mysteries|63|0|1|6|In-game|26
 |50|Legends Quest|139|0|1|75|Unstarted|81
 |49|Gertrude's Cat|180|0|1|100|In-game|66
@@ -120,15 +120,15 @@ Have a config not listed here? Feel free to update this page or let us know on t
 |46|Dwarf Cannon|0|0|1|11|In-game|48
 |45|Watch Tower|212|0|1|13|Unstarted|130
 |44|The Tourist Trap|197|0|1|30|In-game|122
-|43|Observatory Quest||||||95
-|42|Underground Pass||||||128
-|41|Shilo Village||||||113
+|43|Observatory Quest|112|0|1|7||95
+|42|Underground Pass|162|0|1|?||128
+|41|Shilo Village|116|0|1|15||113
 |40|The Grand Tree|150|0|1|160|Unstarted|70
 |39|Jungle Potion|175|0|1|12|In-game|80
 |38|Biohazard|68|0|1|?||35
 |37|Waterfall Quest|65|0|1|10|In-game|64
-|36|Sea Slug||||||108
-|35|Plague City||||||97
+|36|Sea Slug|159|0|1|12||108
+|35|Plague City|165|0|1|29||97
 |34|Sheep Herder|60|0|1|3|In-game|112
 |33|Hazeel Cult|223|0|1|9|Unstarted|73
 |32|Fight Arena|17|0|1|14|Unstarted|60
