@@ -47,9 +47,9 @@ Have a config not listed here? Feel free to update this page or let us know on t
 |119|The Fremennik Isles||||||132
 |118|Cold War||||||131
 |117|Contact!||||||38
-|116|Animal Magnetism|939?|0|1|150?|In-game|32
+|116|Animal Magnetism|939|0|1|240|In-game|32
 |115|Eagles' Peak||||||50
-|114|Enlightened Journey||||||54
+|114|Enlightened Journey|912|0|1||Unstarted|54
 |113|My Arm's Big Adventure||||||93
 |112|Elemental Workshop II||||||52
 |111|Slug Menace||||||109
@@ -70,14 +70,14 @@ Have a config not listed here? Feel free to update this page or let us know on t
 |96|The Hand in the Sand||||||71
 |95|Devious Minds||||||45
 |94|Spirits of the Elid||||||115
-|93|Ratcatchers||||||100
+|93|Ratcatchers|607|0|1|127|Unstarted|100
 |92|Making History||||||85
 |91|Shadow of the Storm||||||111
-|90|Rum Deal||||||106
+|90|Rum Deal|600|0|1|19|Unstarted|106
 |89|Mourning's Ends Part II||||||91
 |88|Wanted!||||||129
 |87|A Tail of Two Cats||||||118
-|86|Garden of Tranquility||||||65
+|86|Garden of Tranquility|553|0|1||Unstarted|65
 |85|Forgettable Tale of a Drunken Dwarf||||||62
 |84|Mourning's Ends Part I|517|0|1|8|Unstarted|90
 |83|Recruitment Drive||||||102
@@ -91,10 +91,10 @@ Have a config not listed here? Feel free to update this page or let us know on t
 |75|The Feud||||||59
 |74|Between a Rock...||||||33
 |73|Mountain Daughter||||||89
-|72|One Small Favour||||||96
+|72|One Small Favour|416|0|1|276|Unstarted|96
 |71|Ghosts Ahoy||||||67
 |70|Roving Elves|402|0|1|6|In-game|104
-|69|Creature of Fenkenstrain||||||40
+|69|Creature of Fenkenstrain|399|0|1|7|Unstarted Config 400 also turns quest yellow|40
 |68|In Search of the Myreque|387|0|1|105|Unstarted|79
 |67|Troll Romance||||||126
 |66|Haunted Mine|382|0|1|11|Unstarted|72
@@ -115,7 +115,7 @@ Have a config not listed here? Feel free to update this page or let us know on t
 |51|Rune Mysteries|63|0|1|6|In-game|26
 |50|Legends Quest|139|0|1|75|Unstarted|81
 |49|Gertrude's Cat|180|0|1|100|In-game|66
-|48|Digsite Quest||||||46
+|48|The Dig Site|131|0|1||Unstarted|46
 |47|Murder Mystery|192|0|1|2|Unstarted|92
 |46|Dwarf Cannon|0|0|1|11|In-game|48
 |45|Watch Tower|212|0|1|13|Unstarted|130
@@ -139,8 +139,8 @@ Have a config not listed here? Feel free to update this page or let us know on t
 |27|Monk's Friend|30|0|1|80|Files are somewhere on the Discord|88
 |26|Fishing Contest|11|0|1|5|In-game|61
 |25|Tribal Totem|200|0|1|5||125
-|24|Family Crest|148|0|1|11||58
-|23|Scorpion Catcher|76|?|?|?||107
+|24|Family Crest|148|0|1|11|Unstarted|58
+|23|Scorpion Catcher|76|0|1|?||107
 |22|Heroes Quest|188|0|1|15|Unstarted|74
 |21|Merlin's Crystal|14|0|1|7|In-game|86
 |20|Witch's House|226|0|1|7|In-game|123
