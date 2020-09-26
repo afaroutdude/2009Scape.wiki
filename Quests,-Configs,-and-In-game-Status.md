@@ -46,29 +46,29 @@ Have a config not listed here? Feel free to update this page or let us know on t
 |120|Tower of Life|977|0|1|?||133|
 |119|The Fremennik Isles|970|0|1|?|development|132|
 |118|Cold War|968|0|1|?||131|
-|117|Contact!|964|0|1|?||38|
+|117|Contact!|964|0|1|130||38|
 |116|Animal Magnetism|939|0|1|240|In-game|32|
 |115|Eagles' Peak|934|0|1|?||50|
-|114|Enlightened Journey|912|0|1|?||54|
+|114|Enlightened Journey|912|0|1|200||54|
 |113|My Arm's Big Adventure|905|0|1|311||93|
-|112|Elemental Workshop II|896|0|1|?||52|
+|112|Elemental Workshop II|896|0|1|11||52|
 |111|Slug Menace|874|0|1|?||109|
 |110|Darkness of Hallowvale|869|0|1|?||41|
-|109|The Eyes of Glouphrie|844|0|1|?||55|
+|109|The Eyes of Glouphrie|844|0|1|60||55|
 |108|Lunar Diplomacy|823|0|1|?||84|
 |107|A Fairy Tale Part II|810|0|1|81||57|
-|106|Death to the Dorgeshuun|794|0|1|?||42|
+|106|Death to the Dorgeshuun|794|0|1|13||42|
 |105|Royal Trouble|730|0|1|21||105|
-|104|Swan Song|723|0|1|?||116|
+|104|Swan Song|723|0|1|200||116|
 |103|Rag and Bone Man|714|0|1|4||99|
 |102|A Soul's Bane|709|0|1|1261|development|114|
 |101|In Aid of the Myreque|705|0|1|16293||78|
 |100|Recipe for Disaster|678|0|1|?||101|
-|99|A Fairy Tale Part I|671|0|1|?||56|
+|99|A Fairy Tale Part I|671|0|1|218||56|
 |98|Cabin Fever|655|0|1|131||36|
 |97|Enakhra's Lament|641|0|1|70||53|
 |96|The Hand in the Sand|635|0|1|160||71|
-|95|Devious Minds|622|0|1|?||45|
+|95|Devious Minds|622|0|1|80||45|
 |94|Spirits of the Elid|616|0|1|60||115|
 |93|Ratcatchers|607|0|1|127|Unstarted|100|
 |92|Making History|604|0|1|4||85|
@@ -77,7 +77,7 @@ Have a config not listed here? Feel free to update this page or let us know on t
 |89|Mourning's Ends Part II|574|0|9|60||91|
 |88|Wanted!|571|0|1|?||129|
 |87|A Tail of Two Cats|568|0|1|?||118|
-|86|Garden of Tranquility|553|0|1|?|Unstarted|65|
+|86|Garden of Tranquility|553|0|1|60|Unstarted|65|
 |85|Forgettable Tale of a Drunken Dwarf|521|0|1|140||62|
 |84|Mourning's Ends Part I|517|0|1|8|Unstarted|90|
 |83|Recruitment Drive|496|0|1|10||102|
@@ -86,7 +86,7 @@ Have a config not listed here? Feel free to update this page or let us know on t
 |80|Zogre Flesh Eaters|455|0|1|461||39|
 |79|Tears of Guthix|449|0|1|42|40 also shows unfinished|119|
 |78|Icthlarin's Little Helper|445|0|1|26||77|
-|77|Desert Treasure|440|0|1|?||44|
+|77|Desert Treasure|440|0|1|15||44|
 |76|The Golem|437|0|1|10||69|
 |75|The Feud|435|0|1|28||59|
 |74|Between a Rock...|433|0|1|110||33|
@@ -105,13 +105,13 @@ Have a config not listed here? Feel free to update this page or let us know on t
 |61|Shades of Mort'ton|339|0|1|?||110|
 |60|Eadgar's Ruse|335|0|1|110|Unstarted|49|
 |59|Regicide|328|0|1|15||103|
-|58|Tai Bwo Wannai Trio|320|0|1|?||117|
+|58|Tai Bwo Wannai Trio|320|0|3|?||117|
 |57|Troll Stronghold|317|0|1|?||127|
-|56|Death Plateau|314|0|1|?||43|
+|56|Death Plateau|314|0|1|80||43|
 |55|Nature Spirit|307|0|1|110|Unstarted|94|
 |54|Priest In Peril|302|0|1|100|In-game|98|
 |53|Elemental Workshop I|299|0|1|-1||51|
-|52|Big Chompy Bird Hunting|293|0|1|?||34|
+|52|Big Chompy Bird Hunting|293|0|1|65||34|
 |51|Rune Mysteries|63|0|1|6|In-game|26|
 |50|Legends Quest|139|0|1|75|Unstarted|81|
 |49|Gertrude's Cat|180|0|1|100|In-game|66|
@@ -125,7 +125,7 @@ Have a config not listed here? Feel free to update this page or let us know on t
 |41|Shilo Village|116|0|1|15||113|
 |40|The Grand Tree|150|0|1|160|Unstarted|70|
 |39|Jungle Potion|175|0|1|12|In-game|80|
-|38|Biohazard|68|0|1|?||35|
+|38|Biohazard|68|0|1|16||35|
 |37|Waterfall Quest|65|0|1|10|In-game|64|
 |36|Sea Slug|159|0|1|12||108|
 |35|Plague City|165|0|1|29||97|
